@@ -1,0 +1,112 @@
+/* Fuente general */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Encabezado */
+header {
+  background-color: #b71c1c; /* rojo oscuro */
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Navegación */
+nav ul {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 5px;
+  display: inline-block;
+}
+
+nav ul li a {
+  color: white;
+  background-color: #e53935; /* rojo fuerte */
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  background-color: #c62828; /* tono más oscuro al pasar */
+}
+
+/* Secciones */
+.section {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid #e53935;
+  border-radius: 10px;
+}
+
+.section h2 {
+  color: #b71c1c;
+  font-size: 24px;
+  margin-top: 0;
+}
+
+.section p,
+.section ul {
+  font-size: 16px;
+}
+
+/* Formularios */
+label {
+  margin: 10px 0;
+  display: block;
+}
+
+input, select {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="submit"] {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #c62828;
+}
+
+/* Confirmación */
+#confirmacion {
+  margin: 20px;
+  padding: 15px;
+  background-color: #ffcdd2; /* rojo claro */
+  border: 2px solid #c62828;
+  color: #b71c1c;
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* Pie de página */
+footer {
+  background-color: #b71c1c;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
